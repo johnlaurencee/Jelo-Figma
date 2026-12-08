@@ -186,8 +186,11 @@ section { padding: 96px 40px; }
 .hero__subtitle {
   animation: fadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.55s both;
 }
-.hero__social {
+.hero__contact {
   animation: fadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.72s both;
+}
+.hero__social {
+  animation: fadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.88s both;
 }
 
 .hero {
